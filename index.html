@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qstas POS</title>
+  <meta name="description" content="Qstas POS is a fast, offline-first point of sale for shops.">
+  <style>
+    :root { color-scheme: light; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --brand: #059669; --bg: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 64px 24px 80px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #d1fae5; color: #065f46; font-size: 13px; font-weight: 600; letter-spacing: .02em; }
+    h1 { margin: 18px 0 10px; font-size: clamp(34px, 6vw, 48px); line-height: 1.1; letter-spacing: -.02em; }
+    p.lead { margin: 0 0 28px; font-size: 19px; color: var(--muted); max-width: 62ch; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 32px 0; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .card h2 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    a.button { display: inline-block; padding: 10px 16px; border-radius: 10px; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; }
+    a.button.secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    footer a { color: var(--brand); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Qstas POS</span>
+    <h1>Point of sale that keeps selling offline.</h1>
+    <p class="lead">Qstas is a desktop cashier system for shops: fast checkout, barcode labels, stock control, suppliers, shifts and reports — with data kept on the shop's own computer.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Offline-first</h2>
+        <p>Sales and stock work without an internet connection, using a local SQLite database.</p>
+      </div>
+      <div class="card">
+        <h2>Local &amp; encrypted backups</h2>
+        <p>Keep automatic local snapshots and optionally upload encrypted backups to your own Google Drive.</p>
+      </div>
+      <div class="card">
+        <h2>Your data stays yours</h2>
+        <p>Qstas has no central data server. Google Drive backups go directly from your shop computer to your Drive.</p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a class="button" href="privacy.html">Privacy Policy</a>
+      <a class="button secondary" href="mailto:copycatjinx@gmail.com">Contact</a>
+    </div>
+
+    <footer>
+      &copy; 2026 Qstas POS · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:copycatjinx@gmail.com">copycatjinx@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
